@@ -2,10 +2,10 @@
   "id": 1,
   "ios": "1.4.2",
   "android": "1.4.2",
-  "ios_inspection":false,
-  "android_inspection":false,
+  "ios_inspection":true,
+  "android_inspection":true,
   "ios_url": "https://apps.apple.com/en/app/ai-quiz-generator-quizlook/id6741089091",
   "android_url": "https://play.google.com/store/apps/details?id=com.quizlook",
-  "ios_server_reason": "No issues.",
-  "android_server_reason": "No issues."
+  "ios_server_reason": "We apologize for the inconvenience. The server is currently undergoing maintenance, and we expect to finish before 7:00 PM KST.",
+  "android_server_reason": "We apologize for the inconvenience. The server is currently undergoing maintenance, and we expect to finish before 7:00 PM KST."
 }
